@@ -31,6 +31,7 @@
 - [Skyscanner](https://www.skyscanner.com/) - A flight comparison tool for finding the best airfare deals.
 - [Google Flights](https://www.google.com/flights) - A powerful search tool for finding flights and tracking prices.
 - [Secret Flying](https://www.secretflying.com/) - A website that shares error fares and cheap flight deals.
+- [CheapestFlights.app](https://cheapestflights.app/) - Flight price comparison and budget airfare finder guide for spotting low-cost routes and fare drops.
 
 ## Accommodation
 
